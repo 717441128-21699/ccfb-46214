@@ -1,0 +1,16 @@
+{
+  "name": "pigeon-whistle-synth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "watch": "tsc -p tsconfig.json --watch",
+    "start": "node server.mjs",
+    "test": "node --test \"test/*.test.js\" \"test/**/*.test.js\"",
+    "smoke": "node test/browser-smoke.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
